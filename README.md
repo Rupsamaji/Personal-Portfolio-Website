@@ -1,4 +1,3 @@
-# PRODIGY_WD_04
 # Personal Portfolio Website
 
 This project is a personal portfolio website created to showcase my technical skills, projects, and background as a Computer Science student. The website provides an overview of my work, interests, and contact information in a clean and interactive design.
