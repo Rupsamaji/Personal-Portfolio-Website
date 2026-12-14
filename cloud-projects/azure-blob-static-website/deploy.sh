@@ -27,13 +27,13 @@ az storage blob service-properties update \
   --index-document index.html \
   --404-document 404.html >/dev/null
 
-echo "Uploading website files to the $web container..."
+echo "Uploading HTML website files to the $web container..."
 az storage blob upload-batch \
   --account-name "$AZURE_STORAGE_ACCOUNT" \
   --destination '$web' \
   --source . \
   --auth-mode login \
-  --pattern 'index.html'
+  --pattern '*.html'
 
 echo "Deployment complete. Find the primary endpoint in Storage account > Static website."
 echo "Review permissions and delete the resource group when the learning project is no longer needed."
