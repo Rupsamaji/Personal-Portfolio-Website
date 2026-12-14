@@ -18,6 +18,11 @@ This project is a personal portfolio website created to showcase my technical sk
 - CSS
 - JavaScript
 
+## Cloud Learning Projects
+
+- [AWS S3 Static Website Hosting](cloud-projects/aws-s3-static-website/) — sample website, AWS CLI deployment script, and setup guide.
+- [Microsoft Azure Blob Storage Static Website](cloud-projects/azure-blob-static-website/) — sample website, Azure CLI deployment script, and setup guide.
+
 ## Sections Included
 
 - Home
@@ -32,4 +37,4 @@ The goal of this portfolio is to create a professional online presence where rec
 
 ## Live Website
 
-You can view the live portfolio here:https://rupsamaji.github.io/PRODIGY_WD_04/
+You can view the live portfolio here: https://rupsamaji.github.io/PRODIGY_WD_04/
