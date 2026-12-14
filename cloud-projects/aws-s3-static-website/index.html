@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud Portfolio | AWS S3</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f5f7fb;color:#172033;line-height:1.6}
+    header{padding:72px 8%;background:linear-gradient(120deg,#182b49,#f29b38);color:white}
+    header p{max-width:650px}.tag{display:inline-block;padding:6px 12px;border:1px solid #ffffff80;border-radius:20px}
+    main{max-width:900px;margin:35px auto;padding:0 22px}.card{background:white;padding:26px;border-radius:16px;margin:18px 0;box-shadow:0 8px 25px #17203312}
+    h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1}h2{color:#b86b13}ul{padding-left:22px}
+    footer{text-align:center;padding:28px;color:#5b6474}
+  </style>
+</head>
+<body>
+  <header><span class="tag">AWS Cloud Project</span><h1>Static Website Hosting with Amazon S3</h1>
+    <p>A beginner cloud deployment project demonstrating how static web content can be stored in an Amazon S3 bucket and served through a website endpoint.</p>
+  </header>
+  <main>
+    <section class="card"><h2>Project overview</h2><p>This sample page represents a small portfolio website deployed as static content. It uses HTML and CSS and does not require a web server or database.</p></section>
+    <section class="card"><h2>AWS services and concepts</h2><ul><li>Amazon S3 bucket for object storage</li><li>Static website hosting configuration</li><li>Index and error documents</li><li>Bucket policy and public-read considerations</li><li>AWS CLI for repeatable deployment</li></ul></section>
+    <section class="card"><h2>Deployment workflow</h2><p>Create a bucket, enable static website hosting, upload the website files, configure the required access policy, and open the S3 website endpoint. See the project README for commands and security notes.</p></section>
+  </main>
+  <footer>Cloud learning project · HTML · CSS · Amazon S3</footer>
+</body>
+</html>
